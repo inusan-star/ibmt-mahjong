@@ -29,7 +29,7 @@ cd ..
 
 ### 1. Place Mjlog Files
 
-Download Tenhou `.mjlog` files (e.g., from [Tenhou Log](https://tenhou.net/sc/raw/)) and place them into the `data/mjlogs/` directory. The `data/mjlog_list.json` file contains the list of `.mjlog` file identifiers used in this project.
+Download Tenhou `.mjlog` files (e.g., from [Tenhou Log](https://tenhou.net/sc/raw/)) and place them into the `data/mjlogs/` directory.
 
 ```bash
 mkdir -p data/mjlogs
